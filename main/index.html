@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Meeting Minutes Generator</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>AI Meeting Minutes Generator</h1>
+    <p>Turn raw meeting notes into formatted minutes with summary, decisions, and action items.</p>
+  </header>
+  <div class="card">
+    <label>Raw notes</label>
+    <textarea id="notes" style="min-height:220px" placeholder="paste your meeting notes â€” one bullet or sentence per line"></textarea>
+    <button class="btn btn-primary" id="go">Generate Minutes</button>
+  </div>
+  <div class="card"><h2>Minutes</h2><div class="output" id="out">â€”</div><div class="btn-row"><button class="btn btn-secondary" id="copy">Copy</button></div></div>
+  <footer>Runs entirely in your browser. Nothing is sent anywhere.</footer>
+</div>
+<div class="toast" id="toast">Copied!</div>
+<script src="script.js"></script>
+</body>
+</html>
